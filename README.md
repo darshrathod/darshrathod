@@ -2,7 +2,7 @@ Hey there 👋
 
 My name is Darsh Rathod, I am pursuing  B.E. in AIML from L.D. College of Engineering.
 
-I'm a Co-founder of Agulous and also the President of Rotaract Club of LDCE (2025 - 26) and past Dep. PSD (2024 - 25).
+I'm a Co-founder of Agulous and also Past President of Rotaract Club of LDCE (2025 - 26).
 
 I have a keen interest in Machine Learning and Cybersecurity and OSINT.
 
